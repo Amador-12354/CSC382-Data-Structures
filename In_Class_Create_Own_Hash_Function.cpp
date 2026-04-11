@@ -1,5 +1,6 @@
 // In_Class_Create_Own_Hash_Function.cpp : This file contains the 'main' function. Program execution begins and ends there.
-//The hash function I decided to write is a shift and add manipulation function that will shift and add. I did some research about this function and how it was inspired by the DJB2 algorithm.
+//The hash function I decided to write is a shift and add manipulation function that will shift and add. I did some research about this function 
+//and how it was inspired by the DJB2 algorithm.
 
 #include <iostream>
 using namespace std;
